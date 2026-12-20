@@ -39,7 +39,22 @@ Find me on [GitHub](https://github.com/andrewflowers).
 - [Obama Hasn’t Given Up On The TPP](https://web.archive.org/web/20161105122838/http://fivethirtyeight.com/features/obama-hasnt-given-up-on-the-tpp/)
 - [Your Final Debate Briefing Book: The Policies](https://web.archive.org/web/20230526033142/https://fivethirtyeight.com/features/your-debate-briefing-book-the-policies/?amp)
 - [Why So Many Poor Americans Don't Get Help Paying For Housing](https://web.archive.org/web/20230525223907/https://fivethirtyeight.com/features/why-so-many-poor-americans-dont-get-help-paying-for-housing/?amp)
-  
+- [How We Undercounted Evictions By Asking The Wrong Questions](https://web.archive.org/web/20160915144918/http://fivethirtyeight.com/features/how-we-undercounted-evictions-by-asking-the-wrong-questions/)
+- [Why Critics Of Free Trade Are Talking China, Not NAFTA](https://web.archive.org/web/20230526013430/https://fivethirtyeight.com/features/why-critics-of-free-trade-are-talking-china-not-nafta/?amp)
+- [The Warriors’ Improbable Comeback](https://abc7chicago.com/post/from-fivethirtyeight-the-warriors-improbable-comeback/1366627/)
+- [The National Parks Have Never Been More Popular](https://web.archive.org/web/20230526203324/https://fivethirtyeight.com/features/the-national-parks-have-never-been-more-popular/?amp)
+- [What Would Happen If We Just Gave People Money?](https://web.archive.org/web/20230526185655/https://fivethirtyeight.com/features/universal-basic-income/?amp)
+- [Some People Are Too Superstitious To Have A Baby On Friday The 13th](https://abc7ny.com/post/too-superstitious-to-have-a-baby-on-friday-the-13th/1337952/) (contributed analysis)
+- [Rich Kids Stay Rich, Poor Kids Stay Poor](https://web.archive.org/web/20230526182009/https://fivethirtyeight.com/features/rich-kids-stay-rich-poor-kids-stay-poor/?amp)
+- [Is Pre-K All It’s Cracked Up To Be?](https://web.archive.org/web/20160105161633/http://fivethirtyeight.com/features/is-pre-k-all-its-cracked-up-to-be/)
+- [Uber Is Serving New York’s Outer Boroughs More Than Taxis Are](https://web.archive.org/web/20150811042446/http://fivethirtyeight.com/features/uber-is-serving-new-yorks-outer-boroughs-more-than-taxis-are/)
+- [How Baby Boomers Get High](https://web.archive.org/web/20190718223136/https://fivethirtyeight.com/features/how-baby-boomers-get-high/)
+- [Reexamining Residency Requirements For Police Officers](https://web.archive.org/web/20230526231945/https://fivethirtyeight.com/features/reexamining-residency-requirements-for-police-officers/?amp)
+- [We Still Don’t Know What $1.6 Trillion Bought Us](https://web.archive.org/web/20230527001707/https://fivethirtyeight.com/features/we-still-dont-know-what-1-6-trillion-bought-us/?amp)
+- [Economic Inequality Continued To Rise In The U.S. After The Great Recession](https://web.archive.org/web/20190612203509/https://fivethirtyeight.com/features/economic-inequality-continued-to-rise-in-the-u-s-after-the-great-recession/)
+- [Trying to Measure the ‘LeBron Effect’ on Game Attendance](https://web.archive.org/web/20190819070544/https://fivethirtyeight.com/features/how-the-lebron-effect-affects-attendance/)
+- [How Thailand’s Coup Could Affect Its Economy](https://web.archive.org/web/20230525105001/https://fivethirtyeight.com/features/how-thailands-coup-could-affect-its-economy/?amp)
+    
 ### Indeed Hiring Lab
 - [Cannabis Jobs in the US Quadruple Since 2016](https://hiringlab.indeed.com/2019/08/08/us-cannabis-jobs/)
 - [Unlimited Vacation: A Rare but Quickly Growing Job Benefit](https://hiringlab.indeed.com/2019/06/18/unlimited-pto/)
@@ -49,5 +64,10 @@ Find me on [GitHub](https://github.com/andrewflowers).
 - [The Top Jobs People Don't Leave](https://hiringlab.indeed.com/2018/03/29/top-jobs-people-dont-leave/)
 - [Interest in Warehousing Jobs Growing Quickly]( https://www.hiringlab.org/2017/12/13/warehousing-jobs-older-workers/)
 - [Timing Matters In the Job Search]( https://www.hiringlab.org/2017/06/27/timing-matters-in-the-job-search/)
+
+### Federal Reserve Bank of Atlanta
+- [The Productivity Paradox: Is Technology Failing or Fueling Growth?](https://fraser.stlouisfed.org/title/econsouth-7149/fourth-quarter-2013-649052?page=5&toc_id=645410)
+- [Demystifying Sovereign Debt in Greece: Why It Matters to Us](https://fraser.stlouisfed.org/title/econsouth-7149/second-quarter-2010-649016?page=8&toc_id=645179)
+- [MMMF, and AMLF, and MMIFF: Part 2 of a 2-part Series](https://fraser.stlouisfed.org/title/8601/item/666763)
 
 For more articles, see my [FiveThirtyEight author page](https://fivethirtyeight.com/contributors/andrew-flowers/), [Recruitonomics author page](https://recruitonomics.com/author/andrewflowers), and the [Hiring Lab site](https://www.hiringlab.org/?s=Andrew+Flowers).
