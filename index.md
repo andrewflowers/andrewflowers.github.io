@@ -26,17 +26,18 @@ Find me on [GitHub](https://github.com/andrewflowers).
 - [Dumbbell Jobs Market: Healthcare Up, Government Down](https://www.recruitonomics.com/p/dumbbell-jobs-market-healthcare-up)
 - [Flying Blind: Navigating Data Gaps During A Shutdown](https://www.recruitonomics.com/p/flying-blind-navigating-data-gaps)
 - [Recruiters: Prepare For Mild Labor Market Stagflation](https://www.recruitonomics.com/p/recruiters-prepare-for-mild-labor)
-- [Job Growth is Treading Water ](https://recruitonomics.com/job-growth-is-treading-water/)
+- [Job Growth Is Treading Water](https://web.archive.org/web/20250614021743/https://recruitonomics.com/job-growth-is-treading-water/)
 - [Is this the Calm Before the Tariff Storm?](https://www.recruitonomics.com/p/is-this-the-calm-before-the-tariff)
-- [The Past, Present, and Future of the US Labor Market](https://recruitonomics.com/the-past-present-and-future-of-the-us-labor-market/)
-- [Is This September Report the October Surprise? ](https://recruitonomics.com/is-the-september-report-the-october-surprise/)
-- [August Jobs Report Leaves Fed with a Coin Flip ](https://recruitonomics.com/august-jobs-report-leaves-fed-with-a-coin-flip/)
+- [The Past, Present, and Future of the US Labor Market](https://web.archive.org/web/20250312184956/https://recruitonomics.com/the-past-present-and-future-of-the-us-labor-market/)
+- [Is This September Report the October Surprise?](https://web.archive.org/web/20250211063025/https://recruitonomics.com/is-the-september-report-the-october-surprise/)
+- [August Jobs Report Leaves Fed with a Coin Flip](https://web.archive.org/web/20240906152838/https://recruitonomics.com/august-jobs-report-leaves-fed-with-a-coin-flip/)
 - [The Rise of the Centaur Worker: ChatGPT's Impact on the Jobs Market](https://www.recruitonomics.com/p/the-rise-of-the-centaur-worker-chatgpts)
 
 ### FiveThirtyEight
 - [Where Trump Got His Edge](https://web.archive.org/web/20230525222648/https://fivethirtyeight.com/features/where-trump-got-his-edge/?amp)
 - [Trump And Clinton Both Want To Fix Infrastructure. But That Doesn’t Mean They’ll Succeed.](https://web.archive.org/web/20161106152448/https://fivethirtyeight.com/features/trump-and-clinton-both-want-to-fix-infrastructure-but-that-doesnt-mean-theyll-succeed/)
 - [Obama Hasn’t Given Up On The TPP](https://web.archive.org/web/20161105122838/http://fivethirtyeight.com/features/obama-hasnt-given-up-on-the-tpp/)
+- [Your Final Debate Briefing Book: The Policies](https://web.archive.org/web/20230526033142/https://fivethirtyeight.com/features/your-debate-briefing-book-the-policies/?amp)
 - [Why So Many Poor Americans Don't Get Help Paying For Housing](https://web.archive.org/web/20230525223907/https://fivethirtyeight.com/features/why-so-many-poor-americans-dont-get-help-paying-for-housing/?amp)
   
 ### Indeed Hiring Lab
