@@ -40,6 +40,12 @@ Find me on [GitHub](https://github.com/andrewflowers).
 - [Why So Many Poor Americans Don't Get Help Paying For Housing](https://web.archive.org/web/20230525223907/https://fivethirtyeight.com/features/why-so-many-poor-americans-dont-get-help-paying-for-housing/?amp)
   
 ### Indeed Hiring Lab
+- [Cannabis Jobs in the US Quadruple Since 2016](https://hiringlab.indeed.com/2019/08/08/us-cannabis-jobs/)
+- [Unlimited Vacation: A Rare but Quickly Growing Job Benefit](https://hiringlab.indeed.com/2019/06/18/unlimited-pto/)
+- [Data Scientist: A Hot Job That Pays Well](https://hiringlab.indeed.com/2019/01/17/data-scientist-job-outlook/)
+- [What Are the Most Family-Friendly or Flexible Jobs in the US?](https://hiringlab.indeed.com/2018/06/14/family-friendly-jobs-us/)
+- [Teachers in Low-Pay States More Likely to Seek Jobs Outside Education](https://hiringlab.indeed.com/2018/04/24/teachers-look-outside-education/)
+- [The Top Jobs People Don't Leave](https://hiringlab.indeed.com/2018/03/29/top-jobs-people-dont-leave/)
 - [Interest in Warehousing Jobs Growing Quickly]( https://www.hiringlab.org/2017/12/13/warehousing-jobs-older-workers/)
 - [Timing Matters In the Job Search]( https://www.hiringlab.org/2017/06/27/timing-matters-in-the-job-search/)
 
