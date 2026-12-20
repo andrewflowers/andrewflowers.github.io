@@ -34,12 +34,11 @@ Find me on [GitHub](https://github.com/andrewflowers).
 - [The Rise of the Centaur Worker: ChatGPT's Impact on the Jobs Market](https://www.recruitonomics.com/p/the-rise-of-the-centaur-worker-chatgpts)
 
 ### FiveThirtyEight
-- [Where Trump Got His Edge](https://fivethirtyeight.com/features/where-trump-got-his-edge/)
-- [Trump And Clinton Both Want To Fix Infrastructure. But That Doesn&#8217;t Mean They&#8217;ll Succeed.](https://fivethirtyeight.com/features/trump-and-clinton-both-want-to-fix-infrastructure-but-that-doesnt-mean-theyll-succeed/)
-- [Obama Hasn&#8217;t Given Up On The TPP](https://fivethirtyeight.com/features/obama-hasnt-given-up-on-the-tpp/)
-- [Your Final Debate Briefing Book: The Policies](https://fivethirtyeight.com/features/your-debate-briefing-book-the-policies/)
-- [Why So Many Poor Americans Don’t Get Help Paying For Housing](https://fivethirtyeight.com/features/why-so-many-poor-americans-dont-get-help-paying-for-housing/)
-
+- [Where Trump Got His Edge](https://web.archive.org/web/20230525222648/https://fivethirtyeight.com/features/where-trump-got-his-edge/?amp)
+- [Trump And Clinton Both Want To Fix Infrastructure. But That Doesn’t Mean They’ll Succeed.](https://web.archive.org/web/20161106152448/https://fivethirtyeight.com/features/trump-and-clinton-both-want-to-fix-infrastructure-but-that-doesnt-mean-theyll-succeed/)
+- [Obama Hasn’t Given Up On The TPP](https://web.archive.org/web/20161105122838/http://fivethirtyeight.com/features/obama-hasnt-given-up-on-the-tpp/)
+- [Why So Many Poor Americans Don't Get Help Paying For Housing](https://web.archive.org/web/20230525223907/https://fivethirtyeight.com/features/why-so-many-poor-americans-dont-get-help-paying-for-housing/?amp)
+  
 ### Indeed Hiring Lab
 - [Interest in Warehousing Jobs Growing Quickly]( https://www.hiringlab.org/2017/12/13/warehousing-jobs-older-workers/)
 - [Timing Matters In the Job Search]( https://www.hiringlab.org/2017/06/27/timing-matters-in-the-job-search/)
