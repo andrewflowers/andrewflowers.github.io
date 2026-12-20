@@ -2,22 +2,36 @@
 layout: default
 ---
 
-![Andrew Flowers](./assets/Andrew_Flowers_headshot_crop.jpg)
+<img src="./assets/Andrew_Flowers_headshot_2026.jpg" alt="Andrew Flowers" width="575">
 
 ## About
 
-I am Andrew Flowers, Chief Economist at [Appcast](https://www.appcast.io) and Director of [Recruitonomics](https://recruitonomics.com). I previously served as an economist with [Indeed's Hiring Lab](https://www.hiringlab.org) and as a quantitative editor and writer for [FiveThirtyEight](https://fivethirtyeight.com). 
+I am Andrew Flowers, Chief Economist and VP Data Science at [Appcast](https://www.appcast.io) and founder of [Recruitonomics](https://recruitonomics.com). I lead Appcast's economics, customer analytics, and data science teams. As Chief Economist, I advise company leadership and our clients on economic conditions and labor market trends. As VP Data Science, I lead the teams using predictive modeling and analytics to improve Appcast's products. We build tools that help employers make smarter hiring decisions.
+
+I previously served as an economist with [Indeed's Hiring Lab](https://www.hiringlab.org) and as a quantitative editor and writer for [FiveThirtyEight](https://fivethirtyeight.com).
 
 Find me on [GitHub](https://github.com/andrewflowers).
 
 ## Writing
 
 ### Recruitonomics
+- [Second Tsunami of the Week: Massive October Job Gains](https://www.recruitonomics.com/p/second-tsunami-of-the-week-massive)
+- [It's the AI, Stupid](https://www.recruitonomics.com/p/its-the-ai-stupid)
+- [August Job Growth Comes in Hotter Than Expected](https://www.recruitonomics.com/p/august-job-growth-comes-in-hotter)
+- [After Strong Spring, Job Market Has Summer Swoon](https://www.recruitonomics.com/p/after-strong-spring-job-market-has)
+- [The Job Market Has Turned a Corner](https://www.recruitonomics.com/p/the-job-market-has-turned-a-corner)
+- [A Reassuringly Solid Jobs Report Bucks Conventional Wisdom](https://www.recruitonomics.com/p/a-reassuringly-solid-jobs-report)
+- [Choppy Trends Belie Persistent Low-Hire, Low-Fire Job Market](https://www.recruitonomics.com/p/choppy-trends-belie-persistent-low)
+- [The Worst Jobs Report Since The Pandemic](https://www.recruitonomics.com/p/the-worst-jobs-report-since-the-pandemic)
+- [Dumbbell Jobs Market: Healthcare Up, Government Down](https://www.recruitonomics.com/p/dumbbell-jobs-market-healthcare-up)
+- [Flying Blind: Navigating Data Gaps During A Shutdown](https://www.recruitonomics.com/p/flying-blind-navigating-data-gaps)
+- [Recruiters: Prepare For Mild Labor Market Stagflation](https://www.recruitonomics.com/p/recruiters-prepare-for-mild-labor)
 - [Job Growth is Treading Water ](https://recruitonomics.com/job-growth-is-treading-water/)
-- [Is this the Calm Before the Tariff Storm? ](https://recruitonomics.com/is-this-the-calm-before-the-tariff-storm/)
+- [Is this the Calm Before the Tariff Storm?](https://www.recruitonomics.com/p/is-this-the-calm-before-the-tariff)
 - [The Past, Present, and Future of the US Labor Market](https://recruitonomics.com/the-past-present-and-future-of-the-us-labor-market/)
 - [Is This September Report the October Surprise? ](https://recruitonomics.com/is-the-september-report-the-october-surprise/)
 - [August Jobs Report Leaves Fed with a Coin Flip ](https://recruitonomics.com/august-jobs-report-leaves-fed-with-a-coin-flip/)
+- [The Rise of the Centaur Worker: ChatGPT's Impact on the Jobs Market](https://www.recruitonomics.com/p/the-rise-of-the-centaur-worker-chatgpts)
 
 ### FiveThirtyEight
 - [Where Trump Got His Edge](https://fivethirtyeight.com/features/where-trump-got-his-edge/)
